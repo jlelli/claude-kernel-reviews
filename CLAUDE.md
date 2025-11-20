@@ -4,7 +4,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository Overview
 
-This is the Linux kernel source tree (version 6.17). The kernel uses the Kbuild system for building and follows strict coding and submission standards documented in `Documentation/process/`.
+This is guidance for working with Linux kernel source trees. The kernel uses the Kbuild system for building and follows strict coding and submission standards documented in `Documentation/process/`.
+
+To determine the kernel version, check the top-level Makefile for VERSION, PATCHLEVEL, SUBLEVEL, and EXTRAVERSION variables, or run `make kernelversion`.
 
 ## Essential Build Commands
 
@@ -142,8 +144,8 @@ When given a unique message-id (e.g., `review 20250820010415.699353-1-user@domai
 4. Review the applied changes
 
 ### Review with prompts and semcode
-Use prompt /home/jlelli/Work/kernel/review-prompts/review-core.md for
-implementing the review process. Do a general and a patch by patch thorough
+Use prompt ~/Work/kernel/review-prompts/review-core.md for implementing
+the review process. Do a general and a patch by patch thorough
 review and provide both a general summary and patch by patch
 comments/suggestions in a single document at the end.
 Index code with 'semcode-index -s .' before starting the review.
